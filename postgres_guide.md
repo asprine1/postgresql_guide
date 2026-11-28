@@ -4,6 +4,7 @@ https://github.com/a99divx/postgresql-pgadmin-web-wsl2-guide
 
 hostname -I
 
+sudo apt install -y postgresql postgresql-contrib
 sudo service postgresql status
 sudo service postgresql start
 sudo service postgresql stop
